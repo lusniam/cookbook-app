@@ -1,0 +1,26 @@
+{
+  "name": "cookbook-app-server",
+  "version": "1.0.0",
+  "description": "Server for the Cookbook App, a recipe management application.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookbook-app-server": "file:",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-validator": "^6.6.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.6",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  },
+  "author": "Maciej Luśnia",
+  "license": "ISC"
+}

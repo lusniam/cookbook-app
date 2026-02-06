@@ -1,0 +1,1 @@
+Cookbook app for storing and sharing recipes, a final assignment for the Programming Frameworks course, made in MERN stack

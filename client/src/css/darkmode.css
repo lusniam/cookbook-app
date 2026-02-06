@@ -1,0 +1,21 @@
+.dark-mode .card {
+    background-color: #23272b !important;
+    color: #f8f9fa !important;
+    border-color: #23272b !important;
+}
+.dark-mode .form-control {
+    background-color: #23272b !important;
+    color: #f8f9fa !important;
+    border-color: #495057 !important;
+}
+.dark-mode .form-label {
+    color: #f8f9fa !important;
+}
+.dark-mode .btn-primary {
+    background-color: #375a7f !important;
+    border-color: #375a7f !important;
+}
+.darkmode-temp {
+    background-color: #23272b !important;
+    color: #f8f9fa !important;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookbook App</title>
+    <style src="../node_modules/bootstrap/dist/css/bootstrap.min.css"></style>
+    <script>
+    if (localStorage.getItem("darkMode") === "true") {
+        document.addEventListener("DOMContentLoaded", function() {
+            document.body.classList.add('bg-dark', 'text-light');
+            document.body.classList.remove('bg-light', 'text-dark');
+            document.body.classList.add('dark-mode');
+        });
+    }
+    </script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
